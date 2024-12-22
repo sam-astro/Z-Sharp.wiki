@@ -58,4 +58,4 @@ var person = new Person("Alice", 30);
 person.greet(); // Output: "Hello, my name is Alice and I am 30 years old."
 ```
 ## Conclusion
-Z# is a simple and easy-to-learn programming language that can be a great option for beginner programmers. Its high-level syntax and dynamic typing make it easy to get started with, while its support for object-oriented programming and garbage collection provide more advanced features for more experienced programmers. 
+Z# is a simple and easy-to-learn programming language that can be a great option for beginner programmers. Its high-level syntax and dynamic typing make it easy to get started with, while its support for object-oriented programming and garbage collection provides more advanced features for more experienced programmers. 
